@@ -1,0 +1,20 @@
+# Java
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Node.js
+node_modules/
+
+# IDE files
+.vscode/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
